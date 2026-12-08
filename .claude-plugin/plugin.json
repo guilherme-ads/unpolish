@@ -1,0 +1,14 @@
+{
+  "name": "unpolish",
+  "description": "Reescreve e avalia texto em português para tirar a cara de IA, com nota de 0 a 50.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Guilherme",
+    "url": "https://github.com/guilherme-ads"
+  },
+  "homepage": "https://github.com/guilherme-ads/unpolish",
+  "repository": "https://github.com/guilherme-ads/unpolish",
+  "license": "MIT",
+  "keywords": ["escrita", "revisão", "português", "humanizar", "writing", "portuguese"],
+  "skills": ["./"]
+}
