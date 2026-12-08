@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "unpolish",
+  "owner": {
+    "name": "Guilherme",
+    "url": "https://github.com/guilherme-ads"
+  },
+  "description": "Instala a skill Unpolish como plugin do Claude Code.",
+  "plugins": [
+    {
+      "name": "unpolish",
+      "source": "./",
+      "description": "Reescreve e avalia texto em português para tirar a cara de IA, com nota de 0 a 50.",
+      "license": "MIT",
+      "keywords": ["escrita", "revisão", "português", "humanizar"]
+    }
+  ]
+}
